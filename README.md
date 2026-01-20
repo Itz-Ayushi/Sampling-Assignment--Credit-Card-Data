@@ -5,27 +5,21 @@ This project addresses the challenge of handling highly imbalanced datasets in m
 ## 📊 Project Workflow
 
 1.  **Dataset Preparation**: The original dataset contained a severe class imbalance (9 fraud cases vs 763 legitimate cases).
-2.  **Data Balancing**: Applied **Random Oversampling** to create a balanced population of 1,526 total records (763 per class).
-3.  **Sampling**: Extracted 5 unique samples using distinct statistical methods.
-4.  **Benchmarking**: Evaluated 5 different Machine Learning models across all samples to find the best combination.
+2.  **Data Balancing**: Applied Random Oversampling to fix the 98% class imbalance.
+3.  **Sampling**: Generated 5 test sets using unique statistical methods.
+4.  **Benchmarking**: Compared accuracy across 5 different classifiers.
 
 ---
-
 ## 🛠️ Sampling Techniques
-We implemented the following techniques to extract test samples from the balanced data:
-
-* **S1 (Simple Random Sampling)**: Random selection where every row has an equal probability of being chosen.
-* **S2 (Systematic Sampling)**: Selection at a fixed periodic interval (every $n^{th}$ row).
-* **S3 (Stratified Sampling)**: Selection that maintains the percentage of each class from the population.
-* **S4 (Cluster Sampling)**: Dividing the population into clusters and selecting entire clusters randomly.
-* **S5 (Bootstrap Sampling)**: Sampling with replacement, allowing rows to be picked more than once.
-
-
+- **S1: Simple Random** – Equal probability for every row.
+- **S2: Systematic** – Selection at fixed intervals.
+- **S3: Stratified** – Preserves class ratios.
+- **S4: Cluster** – Randomly picks defined data groups.
+- **S5: Bootstrap** – Sampling with replacement.
 
 ---
 
 ## 🤖 Machine Learning Models
-The following models were used for evaluation:
 * **M1**: Logistic Regression
 * **M2**: Decision Tree
 * **M3**: Random Forest
