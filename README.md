@@ -42,11 +42,10 @@ The table below shows the accuracy results for each model-sampling pair:
 
 ---
 
-## 🏁 Key Findings
-* **Best Performers**: The Tree-based models (**Random Forest** and **Decision Tree**) achieved nearly perfect accuracy across almost all sampling methods.
-* **Optimal Sampling**: **Bootstrap Sampling (S5)** and **Cluster Sampling (S4)** provided the best results for linear and distance-based models like Logistic Regression and KNN.
-* **Imbalance Handling**: Balancing the data was critical; without it, models would have failed to detect the minority fraud class despite high overall accuracy.
-
+## 🏁 Key Takeaways
+- **Top Models**: Random Forest (M3) and Decision Tree (M2) reached 100% accuracy.
+- **Top Sampling**: Bootstrap (S5) and Cluster (S4) yielded the best results for linear models.
+- **Logic**: Balancing the data is essential to prevent the model from ignoring fraud cases.
 ---
 
 ## 🚀 How to Run
